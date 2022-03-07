@@ -4,3 +4,6 @@ The association receives the food (fruits and vegetables) and spreads them to po
 
 # The purpose of the project:
 The aim of the project is to build an app that allows volunteers to store information about the quantities of food collected, analyze where the quantities go and how much food was saved and wasted, which helps them to develop the food saving process.
+
+# UML Diagram:
+![UML](https://user-images.githubusercontent.com/92537771/157044749-853a8fca-4f09-46b6-8a09-3f9f020d56aa.jpg)
