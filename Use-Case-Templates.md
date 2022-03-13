@@ -103,7 +103,7 @@
 ## Name –
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Manage Volunteers<br /><br />
 ## Brief Description –
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add, delete and/or edit information of volunteers.<br /><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Add, delete or edit information of volunteers.<br /><br />
 ## Actors –
 Primary Actors:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Admin, Head Admin.<br />
@@ -120,16 +120,16 @@ Secondary Actors:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. The user chooses the desired action.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Add new volunteer:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1. System shows “add new volunteer” page.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.2. User fills volunteer details (first name, last name, password, picture, birthday).<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.2. User fills volunteer details (first name, last name, password, picture, birthday, user type).<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3. User clicks “Done”.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.4. System saves changes into database.<br />
 <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2. Edit volunteer info:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1. System displays “Edit volunteer info” page.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.2. System fetches volunteers list from DB.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.3. System displays all volunteers 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.4. User chooses which volunteer to edit..<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.5. User chooses volunteer details to edit(first name, last name, password, picture, birthday).<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.3. System displays all volunteers.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.4. User chooses which volunteer to edit.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.5. User chooses volunteer details to edit(first name, last name, password, picture, birthday, user type).<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.6. User clicks “Done”.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.7. System saves changes into database.<br />
 <br />
@@ -146,8 +146,8 @@ Secondary Actors:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. System returns to “Manage Volunteers” page.<br />
 <br />
 ## Exception Flows –
-• Steps 3.2.1 and 3.3.1: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Volunteers” page.<br />
-• Steps 3.1.5, 3.2.7, 3.3.6: if for any reason the data saving process failed the system displays error message and returns to the “Manage Volunteers” page. 
+• Steps 3.2.2 and 3.3.2: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Volunteers” page.<br />
+• Steps 3.1.4, 3.2.7, 3.3.7: if for any reason the data saving process failed the system displays error message and returns to the “Manage Volunteers” page. 
 <br />
 ## Postcondition –
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Changes are applied to database.<br />
