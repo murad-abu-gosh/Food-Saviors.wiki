@@ -1,1 +1,1 @@
-Project members: Mohammad Khayyo, Salah Jawabreh, Mo'ath Abu-Jamal, Khaled Edkidk, Murad Abu-Gosh.
+Project members: Mohammad Khayyo, Salah Jawabreh, Muath Abu Jamal, Khaled Edkidk, Murad Abu-Gosh.
