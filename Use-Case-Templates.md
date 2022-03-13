@@ -147,8 +147,8 @@ Secondary Actors:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. System returns to “Manage Volunteers” page.<br />
 <br />
 ## Exception Flows –
-• Steps 3.2.1 and 3.3.1: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Goods” page.<br />
-• Steps 3.1.5, 3.2.7, 3.3.6: if for any reason the data saving process failed the system displays error message and returns to the “Manage Goods” page. 
+• Steps 3.2.1 and 3.3.1: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Volunteers” page.<br />
+• Steps 3.1.5, 3.2.7, 3.3.6: if for any reason the data saving process failed the system displays error message and returns to the “Manage Volunteers” page. 
 <br />
 ## Postcondition –
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Changes are applied to database.<br />
