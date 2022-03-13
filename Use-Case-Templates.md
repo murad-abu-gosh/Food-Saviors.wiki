@@ -92,7 +92,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. System shows “Changes saved successfully” message to user.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. System returns to “Manage Goods” page.<br />
 ## Exception Flows –<br />
-• Steps 3.2.3 and 3.5.3: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Goods” page.
+• Steps 3.2.3 and 3.5.3: if for any reason the data fetch process failed the system displays error message and returns to the “Manage Goods” page.<br />
 • Steps 3.1.5, 3.2.7, 3.3.4, 3.4.5 and 3.5.7: if for any reason the data saving process failed the system displays error message and returns to the “Manage Goods” page. 
 
 ## Postcondition –<br />
