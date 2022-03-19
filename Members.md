@@ -1,5 +1,5 @@
 Project members:
-</br>
+<br />
 1- Mohammad Khayyo<br />
 2- Salah Jawabreh<br />
 3- Muath Abu Jamal<br />
